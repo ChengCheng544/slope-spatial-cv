@@ -1,0 +1,1024 @@
+{
+  "meta": {
+    "n_total_points": 1205,
+    "n_main_study_area_before_excl": 1066,
+    "n_excluded_invalid_coord": 3,
+    "excluded_ids": [
+      268,
+      459,
+      1147
+    ],
+    "n": 1063,
+    "n_features": 84,
+    "n_classes": 4,
+    "zones": {
+      "Zone A": 443,
+      "Zone B": 388,
+      "Zone C": 232
+    },
+    "seeds": [
+      42,
+      59,
+      76,
+      93,
+      110
+    ]
+  },
+  "table1": {
+    "Zone A": {
+      "n": 443,
+      "dominant_lithology": "坡残积土粉砂岩",
+      "dominant_pct": 84.7,
+      "mean_slope_angle_deg": 70.0,
+      "mean_slope_height_m": 7.8,
+      "unstable_pct_L3_L4": 40.9
+    },
+    "Zone B": {
+      "n": 388,
+      "dominant_lithology": "坡残积土花岗岩",
+      "dominant_pct": 57.0,
+      "mean_slope_angle_deg": 62.2,
+      "mean_slope_height_m": 15.5,
+      "unstable_pct_L3_L4": 44.3
+    },
+    "Zone C": {
+      "n": 232,
+      "dominant_lithology": "坡残积土石英砂岩",
+      "dominant_pct": 75.9,
+      "mean_slope_angle_deg": 70.6,
+      "mean_slope_height_m": 11.5,
+      "unstable_pct_L3_L4": 19.0
+    },
+    "Overall": {
+      "n": 1063,
+      "dominant_lithology": "-",
+      "dominant_pct": null,
+      "mean_slope_angle_deg": 67.3,
+      "mean_slope_height_m": 11.4,
+      "unstable_pct_L3_L4": 37.3
+    }
+  },
+  "table2_panelA": [
+    {
+      "k": 5,
+      "I": 0.1371,
+      "E_I": -0.0009,
+      "z": 7.68,
+      "p": 1.554312234475219e-14
+    },
+    {
+      "k": 10,
+      "I": 0.1329,
+      "E_I": -0.0009,
+      "z": 10.42,
+      "p": 0.0
+    },
+    {
+      "k": 20,
+      "I": 0.1079,
+      "E_I": -0.0009,
+      "z": 11.97,
+      "p": 0.0
+    },
+    {
+      "k": 50,
+      "I": 0.0747,
+      "E_I": -0.0009,
+      "z": 13.32,
+      "p": 0.0
+    }
+  ],
+  "table2_panelB": [
+    {
+      "feature": "（2）地层岩性_坡残积土花岗岩",
+      "I": 0.8952,
+      "z": 69.74,
+      "p": 0.0
+    },
+    {
+      "feature": "（2）地层岩性_坡残积土石英砂岩",
+      "I": 0.6853,
+      "z": 53.41,
+      "p": 0.0
+    },
+    {
+      "feature": "（2）地层岩性_坡残积土粉砂岩",
+      "I": 0.6192,
+      "z": 48.26,
+      "p": 0.0
+    },
+    {
+      "feature": "（2）地层岩性_坡残积土",
+      "I": 0.3631,
+      "z": 28.33,
+      "p": 0.0
+    },
+    {
+      "feature": "（5）坡高（m）",
+      "I": 0.2879,
+      "z": 22.48,
+      "p": 0.0
+    },
+    {
+      "feature": "（4）平均坡度（°）",
+      "I": 0.1937,
+      "z": 15.14,
+      "p": 0.0
+    },
+    {
+      "feature": "（7）边坡防护_主动网防护",
+      "I": 0.1381,
+      "z": 10.82,
+      "p": 0.0
+    },
+    {
+      "feature": "（6）汇水条件_无",
+      "I": 0.1378,
+      "z": 10.8,
+      "p": 0.0
+    },
+    {
+      "feature": "（6）汇水条件_有",
+      "I": 0.1378,
+      "z": 10.8,
+      "p": 0.0
+    },
+    {
+      "feature": "（7）边坡防护_无防护",
+      "I": 0.1234,
+      "z": 9.67,
+      "p": 0.0
+    },
+    {
+      "feature": "（2）地层岩性_填土",
+      "I": 0.115,
+      "z": 9.02,
+      "p": 0.0
+    },
+    {
+      "feature": "（3）岩土体结构_填土边坡",
+      "I": 0.1115,
+      "z": 8.75,
+      "p": 0.0
+    },
+    {
+      "feature": "（3）岩土体结构_类土质边坡",
+      "I": 0.1089,
+      "z": 8.55,
+      "p": 0.0
+    },
+    {
+      "feature": "（3）岩土体结构_坡残积土边坡",
+      "I": 0.1056,
+      "z": 8.29,
+      "p": 2.220446049250313e-16
+    },
+    {
+      "feature": "（8）灾害历史_溜坍坍塌",
+      "I": 0.0996,
+      "z": 7.82,
+      "p": 5.10702591327572e-15
+    },
+    {
+      "feature": "（7）边坡防护_毛石挡墙",
+      "I": 0.0868,
+      "z": 6.83,
+      "p": 8.631539927250742e-12
+    },
+    {
+      "feature": "eff_1d",
+      "I": 0.0788,
+      "z": 6.2,
+      "p": 5.521598733793098e-10
+    },
+    {
+      "feature": "（8）灾害历史_无",
+      "I": 0.0688,
+      "z": 5.43,
+      "p": 5.770601152477184e-08
+    },
+    {
+      "feature": "（7）边坡防护_骨架护坡",
+      "I": 0.0684,
+      "z": 5.39,
+      "p": 6.945622721410416e-08
+    },
+    {
+      "feature": "eff_7d",
+      "I": 0.0665,
+      "z": 5.25,
+      "p": 1.547811701030355e-07
+    }
+  ],
+  "table2_summary": {
+    "n_features_total": 84,
+    "n_features_significant": 34,
+    "pct_significant": 41.5
+  },
+  "permutation_test": {
+    "n_permutations": 999,
+    "observed_I_k10": 0.1329,
+    "perm_mean": 0.0015,
+    "perm_std": 0.013,
+    "perm_max": 0.045,
+    "p_permutation": 0.001
+  },
+  "table2_panelC": {
+    "stability_label": {
+      "range_km": 0.448,
+      "nugget": 0.803,
+      "sill": 0.943,
+      "nugget_sill_ratio": 0.852,
+      "structure_strength": "无空间结构",
+      "rmse": 0.0253
+    },
+    "eff_1d": {
+      "range_km": 0.507,
+      "nugget": 0.707,
+      "sill": 0.931,
+      "nugget_sill_ratio": 0.759,
+      "structure_strength": "弱",
+      "rmse": 0.0522
+    },
+    "eff_3d": {
+      "range_km": 0.493,
+      "nugget": 0.705,
+      "sill": 0.929,
+      "nugget_sill_ratio": 0.76,
+      "structure_strength": "弱",
+      "rmse": 0.0504
+    },
+    "eff_7d": {
+      "range_km": 0.525,
+      "nugget": 0.697,
+      "sill": 0.924,
+      "nugget_sill_ratio": 0.754,
+      "structure_strength": "弱",
+      "rmse": 0.0508
+    },
+    "（2）地层岩性_坡残积土石英砂岩": {
+      "range_km": 3.098,
+      "nugget": 0.091,
+      "sill": 1.35,
+      "nugget_sill_ratio": 0.067,
+      "structure_strength": "强",
+      "rmse": 0.036
+    },
+    "（2）地层岩性_坡残积土粉砂岩": {
+      "range_km": 3.023,
+      "nugget": 0.264,
+      "sill": 1.141,
+      "nugget_sill_ratio": 0.231,
+      "structure_strength": "强",
+      "rmse": 0.0329
+    },
+    "（2）地层岩性_坡残积土花岗岩": {
+      "range_km": 3.666,
+      "nugget": 0.0,
+      "sill": 0.703,
+      "nugget_sill_ratio": 0.0,
+      "structure_strength": "强",
+      "rmse": 0.0498
+    }
+  },
+  "table3_cross_semivariogram": {
+    "eff_1d": {
+      "near": 0.3442,
+      "far": 0.4807,
+      "behavior": "INTENSIFY"
+    },
+    "（2）地层岩性_坡残积土石英砂岩": {
+      "near": 0.0317,
+      "far": -0.0728,
+      "behavior": "REVERSAL"
+    }
+  },
+  "table5_cv": {
+    "IID_5fold": {
+      "mean": 0.8391,
+      "std": 0.0039
+    },
+    "LOSO_pooled": {
+      "mean": 0.5099,
+      "std": 0.0
+    },
+    "block_k5": {
+      "mean": 0.8344,
+      "std": 0.0
+    },
+    "block_k10": {
+      "mean": 0.8287,
+      "std": 0.0
+    },
+    "per_zone_IID": {
+      "Zone A": {
+        "mean": 0.8158,
+        "std": 0.0098
+      },
+      "Zone B": {
+        "mean": 0.8104,
+        "std": 0.0025
+      },
+      "Zone C": {
+        "mean": 0.8414,
+        "std": 0.0149
+      }
+    },
+    "per_zone_LOSO": {
+      "Zone A": {
+        "mean": 0.4673,
+        "std": 0.0
+      },
+      "Zone B": {
+        "mean": 0.384,
+        "std": 0.0
+      },
+      "Zone C": {
+        "mean": 0.8017,
+        "std": 0.0
+      }
+    },
+    "IID_minus_LOSO_pp": 32.9
+  },
+  "table4_residual": {
+    "random_cv": {
+      "accuracy": 0.8391,
+      "I_abs": 0.0323,
+      "z_abs": 2.59,
+      "p_abs": 0.009678796052570826,
+      "I_bin": 0.0437,
+      "z_bin": 3.47,
+      "p_bin": 0.0005124409107775119
+    },
+    "loso": {
+      "accuracy": 0.5099,
+      "I_abs": 0.1156,
+      "z_abs": 9.07,
+      "p_abs": 0.0,
+      "I_bin": 0.1312,
+      "z_bin": 10.28,
+      "p_bin": 0.0
+    }
+  },
+  "table7_logo": {
+    "per_lithology": {
+      "坡残积土粉砂岩": {
+        "n": 536,
+        "acc": 0.7761,
+        "std": 0.0
+      },
+      "坡残积土花岗岩": {
+        "n": 221,
+        "acc": 0.8326,
+        "std": 0.0
+      },
+      "坡残积土石英砂岩": {
+        "n": 214,
+        "acc": 0.8037,
+        "std": 0.0
+      },
+      "填土": {
+        "n": 50,
+        "acc": 0.52,
+        "std": 0.0
+      },
+      "坡残积土": {
+        "n": 38,
+        "acc": 0.8421,
+        "std": 0.0
+      }
+    },
+    "pooled": 0.7838,
+    "baseline_IID": 0.8391,
+    "LOSO": 0.5099
+  },
+  "table6_multi_model": {
+    "LR": {
+      "IID": 0.7492,
+      "LOSO": 0.6011,
+      "gap_pp": 14.8,
+      "block_k5": 0.7328,
+      "per_zone_LOSO": {
+        "Zone A": 0.6411,
+        "Zone B": 0.5077,
+        "Zone C": 0.681
+      },
+      "random_cv_residual_I": 0.0384,
+      "loso_residual_I": 0.0392,
+      "residual_ratio": 1.02
+    },
+    "RF": {
+      "IID": 0.8504,
+      "LOSO": 0.677,
+      "gap_pp": 17.3,
+      "block_k5": 0.8494,
+      "per_zone_LOSO": {
+        "Zone A": 0.5011,
+        "Zone B": 0.8015,
+        "Zone C": 0.8491
+      },
+      "random_cv_residual_I": 0.0401,
+      "loso_residual_I": 0.0872,
+      "residual_ratio": 2.17
+    },
+    "XGB": {
+      "IID": 0.8391,
+      "LOSO": 0.5099,
+      "gap_pp": 32.9,
+      "block_k5": 0.8344,
+      "per_zone_LOSO": {
+        "Zone A": 0.4673,
+        "Zone B": 0.384,
+        "Zone C": 0.8017
+      },
+      "random_cv_residual_I": 0.0323,
+      "loso_residual_I": 0.1156,
+      "residual_ratio": 3.58
+    },
+    "LGB": {
+      "IID": 0.8273,
+      "LOSO": 0.6453,
+      "gap_pp": 18.2,
+      "block_k5": 0.8194,
+      "per_zone_LOSO": {
+        "Zone A": 0.447,
+        "Zone B": 0.7861,
+        "Zone C": 0.7888
+      },
+      "random_cv_residual_I": 0.0357,
+      "loso_residual_I": 0.114,
+      "residual_ratio": 3.19
+    }
+  },
+  "error_distance": {
+    "spearman_rho": 0.0965,
+    "p": 0.0016290430372802344,
+    "bins": [
+      {
+        "range_km": "0-0.1",
+        "n": 10,
+        "error_rate": 0.3
+      },
+      {
+        "range_km": "0.1-0.5",
+        "n": 189,
+        "error_rate": 0.4392
+      },
+      {
+        "range_km": "0.5-1.0",
+        "n": 335,
+        "error_rate": 0.4537
+      },
+      {
+        "range_km": "1.0-2.0",
+        "n": 376,
+        "error_rate": 0.5133
+      },
+      {
+        "range_km": "2.0-5.0",
+        "n": 151,
+        "error_rate": 0.596
+      }
+    ]
+  },
+  "coord_augmented": {
+    "acc_no_coord": 0.8325,
+    "acc_with_coord": 0.8213,
+    "delta_pp": -1.13,
+    "residual_I": 0.0478,
+    "p": 0.00015073735708570624
+  },
+  "tableS1_error_lithology": {
+    "坡残积土粉砂岩": {
+      "n": 536,
+      "LOSO_error_rate": 0.5504,
+      "IID_error_rate": 0.1586,
+      "n_zones": 3
+    },
+    "坡残积土花岗岩": {
+      "n": 221,
+      "LOSO_error_rate": 0.6244,
+      "IID_error_rate": 0.1493,
+      "n_zones": 1
+    },
+    "坡残积土石英砂岩": {
+      "n": 214,
+      "LOSO_error_rate": 0.2664,
+      "IID_error_rate": 0.1636,
+      "n_zones": 3
+    },
+    "填土": {
+      "n": 50,
+      "LOSO_error_rate": 0.2,
+      "IID_error_rate": 0.34,
+      "n_zones": 2
+    },
+    "坡残积土": {
+      "n": 38,
+      "LOSO_error_rate": 0.4474,
+      "IID_error_rate": 0.1579,
+      "n_zones": 2
+    }
+  },
+  "gi_star": {
+    "n_hotspot": 94,
+    "pct_hotspot": 8.84,
+    "n_coldspot": 170,
+    "hotspot_by_zone": {
+      "Zone A": 43,
+      "Zone B": 51,
+      "Zone C": 0
+    }
+  },
+  "M1_multiple_comparison": {
+    "n_features_matrix": 84,
+    "n_zero_variance": 2,
+    "zero_variance_features": [
+      "（2）地层岩性_花岗岩",
+      "（8）灾害历史_砂浆脱落"
+    ],
+    "n_tested": 82,
+    "n_raw_significant": 34,
+    "n_bonferroni": 26,
+    "n_bh_fdr05": 33,
+    "bonferroni_threshold": 0.0006097560975609756
+  },
+  "M2_threshold_sensitivity": {
+    "eff_1d": {
+      "near": 0.3442,
+      "far": 0.4807,
+      "by_threshold": {
+        "0.02": "INTENSIFY",
+        "0.05": "INTENSIFY",
+        "0.1": "INTENSIFY",
+        "0.15": "STABLE"
+      }
+    },
+    "（2）地层岩性_坡残积土石英砂岩": {
+      "near": 0.0317,
+      "far": -0.0728,
+      "by_threshold": {
+        "0.02": "REVERSAL",
+        "0.05": "REVERSAL",
+        "0.1": "REVERSAL",
+        "0.15": "STABLE"
+      }
+    }
+  },
+  "M4_gi_permutation": {
+    "n_analytic_z_gt_1_96_one_sided": 94,
+    "n_perm_p_lt_05_uncorrected": 158,
+    "n_perm_fdr_significant": 0,
+    "by_zone_fdr": {
+      "Zone A": 0,
+      "Zone B": 0,
+      "Zone C": 0
+    },
+    "n_permutations": 999
+  },
+  "H1_direct_test": {
+    "metric": "LOSO 测试样本到最近训练样本的标准化特征空间欧氏距离",
+    "spearman_overall": -0.1601,
+    "p_overall": 1.5437862344285537e-07,
+    "spearman_within_zone": -0.2144,
+    "p_within_zone": 1.60240884167469e-12,
+    "quintiles": [
+      {
+        "quintile": "Q1",
+        "n": 213,
+        "mean_feature_distance": 0.239,
+        "error_rate": 0.6244
+      },
+      {
+        "quintile": "Q2",
+        "n": 213,
+        "mean_feature_distance": 1.004,
+        "error_rate": 0.4977
+      },
+      {
+        "quintile": "Q3",
+        "n": 214,
+        "mean_feature_distance": 3.124,
+        "error_rate": 0.5
+      },
+      {
+        "quintile": "Q4",
+        "n": 212,
+        "mean_feature_distance": 4.172,
+        "error_rate": 0.4292
+      },
+      {
+        "quintile": "Q5",
+        "n": 213,
+        "mean_feature_distance": 11.102,
+        "error_rate": 0.3944
+      }
+    ],
+    "median_feature_distance": 3.2007,
+    "error_rate_near_half": 0.5789,
+    "error_rate_far_half": 0.4011
+  },
+  "H1H2_pair_matching": {
+    "all_features": {
+      "bins": [
+        {
+          "dist_range": [
+            0.0,
+            0.474
+          ],
+          "n_cross": 406,
+          "agreement_cross": 0.3842,
+          "n_within": 1047,
+          "agreement_within": 0.8214,
+          "diff": -0.4372,
+          "p": 2.577206752352547e-59
+        },
+        {
+          "dist_range": [
+            0.474,
+            1.595
+          ],
+          "n_cross": 359,
+          "agreement_cross": 0.3928,
+          "n_within": 1096,
+          "agreement_within": 0.8084,
+          "diff": -0.4156,
+          "p": 2.0026656359880773e-50
+        },
+        {
+          "dist_range": [
+            1.595,
+            4.106
+          ],
+          "n_cross": 629,
+          "agreement_cross": 0.5437,
+          "n_within": 824,
+          "agreement_within": 0.7124,
+          "diff": -0.1687,
+          "p": 4.749765283875107e-11
+        },
+        {
+          "dist_range": [
+            4.106,
+            7.12
+          ],
+          "n_cross": 571,
+          "agreement_cross": 0.4396,
+          "n_within": 883,
+          "agreement_within": 0.6251,
+          "diff": -0.1856,
+          "p": 5.387101753931406e-12
+        },
+        {
+          "dist_range": [
+            7.12,
+            40.161
+          ],
+          "n_cross": 539,
+          "agreement_cross": 0.3989,
+          "n_within": 914,
+          "agreement_within": 0.4792,
+          "diff": -0.0803,
+          "p": 0.0035138067041867883
+        }
+      ],
+      "closest20_cross": 0.3842,
+      "closest20_within": 0.8214
+    },
+    "exclude_lithology": {
+      "bins": [
+        {
+          "dist_range": [
+            0.0,
+            0.327
+          ],
+          "n_cross": 632,
+          "agreement_cross": 0.4525,
+          "n_within": 831,
+          "agreement_within": 0.8315,
+          "diff": -0.379,
+          "p": 4.131543084474184e-52
+        },
+        {
+          "dist_range": [
+            0.327,
+            0.741
+          ],
+          "n_cross": 775,
+          "agreement_cross": 0.4813,
+          "n_within": 718,
+          "agreement_within": 0.8148,
+          "diff": -0.3335,
+          "p": 8.825335246529364e-41
+        },
+        {
+          "dist_range": [
+            0.741,
+            3.388
+          ],
+          "n_cross": 727,
+          "agreement_cross": 0.5447,
+          "n_within": 729,
+          "agreement_within": 0.7545,
+          "diff": -0.2098,
+          "p": 7.835771822979566e-17
+        },
+        {
+          "dist_range": [
+            3.388,
+            6.122
+          ],
+          "n_cross": 664,
+          "agreement_cross": 0.5075,
+          "n_within": 792,
+          "agreement_within": 0.6389,
+          "diff": -0.1314,
+          "p": 5.640865651781591e-07
+        },
+        {
+          "dist_range": [
+            6.122,
+            40.136
+          ],
+          "n_cross": 671,
+          "agreement_cross": 0.383,
+          "n_within": 785,
+          "agreement_within": 0.4968,
+          "diff": -0.1138,
+          "p": 1.6825034471439587e-05
+        }
+      ],
+      "closest20_cross": 0.4525,
+      "closest20_within": 0.8315
+    }
+  },
+  "distance_matched": {
+    "median_dist_loso_km": 0.992,
+    "median_dist_block_km": 0.453,
+    "bins": [
+      {
+        "range_km": [
+          0,
+          0.25
+        ],
+        "n_loso": 61,
+        "err_loso": 0.393,
+        "n_block": 219,
+        "err_block": 0.128,
+        "diff": 0.266
+      },
+      {
+        "range_km": [
+          0.25,
+          0.5
+        ],
+        "n_loso": 138,
+        "err_loso": 0.449,
+        "n_block": 363,
+        "err_block": 0.171,
+        "diff": 0.278
+      },
+      {
+        "range_km": [
+          0.5,
+          1.0
+        ],
+        "n_loso": 335,
+        "err_loso": 0.454,
+        "n_block": 235,
+        "err_block": 0.187,
+        "diff": 0.266
+      },
+      {
+        "range_km": [
+          1.0,
+          2.0
+        ],
+        "n_loso": 376,
+        "err_loso": 0.513,
+        "n_block": 191,
+        "err_block": 0.173,
+        "diff": 0.341
+      },
+      {
+        "range_km": [
+          2.0,
+          100.0
+        ],
+        "n_loso": 153,
+        "err_loso": 0.588,
+        "n_block": 55,
+        "err_block": 0.164,
+        "diff": 0.425
+      }
+    ],
+    "min_gap_pp": 26.6,
+    "max_gap_pp": 42.5
+  },
+  "class_metrics": {
+    "n_per_class": {
+      "0": 263,
+      "1": 403,
+      "2": 277,
+      "3": 120
+    },
+    "majority_baseline": 0.379,
+    "IID": {
+      "accuracy": 0.833,
+      "balanced_accuracy": 0.829,
+      "macro_f1": 0.835,
+      "recall": {
+        "0": 0.783,
+        "1": 0.821,
+        "2": 0.91,
+        "3": 0.8
+      },
+      "precision": {
+        "0": 0.837,
+        "1": 0.821,
+        "2": 0.821,
+        "3": 0.897
+      },
+      "f1": {
+        "0": 0.809,
+        "1": 0.821,
+        "2": 0.863,
+        "3": 0.846
+      }
+    },
+    "LOSO": {
+      "accuracy": 0.51,
+      "balanced_accuracy": 0.509,
+      "macro_f1": 0.526,
+      "recall": {
+        "0": 0.205,
+        "1": 0.449,
+        "2": 0.899,
+        "3": 0.483
+      },
+      "precision": {
+        "0": 0.226,
+        "1": 0.413,
+        "2": 0.778,
+        "3": 0.879
+      },
+      "f1": {
+        "0": 0.215,
+        "1": 0.43,
+        "2": 0.834,
+        "3": 0.624
+      }
+    }
+  },
+  "residual_feature_control": {
+    "n_pairs_total": 7261,
+    "n_pairs_near20": 1453,
+    "near_distance_range": [
+      0.0,
+      0.474
+    ],
+    "cross_identical_rate": 0.384,
+    "within_identical_rate": 0.821,
+    "spearman_cross": 0.0568,
+    "p_cross": 0.2536956182130534,
+    "spearman_within": 0.0674,
+    "p_within": 0.029208359458852036
+  },
+  "zone_association": {
+    "（2）地层岩性_坡残积土石英砂岩": {
+      "Zone A": {
+        "est": NaN,
+        "ci": null
+      },
+      "Zone B": {
+        "est": 0.141,
+        "ci": [
+          -0.019,
+          0.307
+        ]
+      },
+      "Zone C": {
+        "est": 0.038,
+        "ci": [
+          -0.068,
+          0.146
+        ]
+      },
+      "range": NaN
+    },
+    "（2）地层岩性_坡残积土粉砂岩": {
+      "Zone A": {
+        "est": -0.247,
+        "ci": [
+          -0.378,
+          -0.109
+        ]
+      },
+      "Zone B": {
+        "est": -0.062,
+        "ci": [
+          -0.17,
+          0.036
+        ]
+      },
+      "Zone C": {
+        "est": -0.05,
+        "ci": [
+          -0.174,
+          0.079
+        ]
+      },
+      "range": 0.197
+    },
+    "（2）地层岩性_坡残积土花岗岩": {
+      "Zone A": {
+        "est": null,
+        "ci": null
+      },
+      "Zone B": {
+        "est": 0.021,
+        "ci": [
+          -0.076,
+          0.107
+        ]
+      },
+      "Zone C": {
+        "est": null,
+        "ci": null
+      },
+      "range": null
+    },
+    "（4）平均坡度（°）": {
+      "Zone A": {
+        "est": -0.179,
+        "ci": [
+          -0.29,
+          -0.078
+        ]
+      },
+      "Zone B": {
+        "est": 0.049,
+        "ci": [
+          -0.045,
+          0.146
+        ]
+      },
+      "Zone C": {
+        "est": 0.227,
+        "ci": [
+          0.115,
+          0.336
+        ]
+      },
+      "range": 0.406
+    },
+    "（5）坡高（m）": {
+      "Zone A": {
+        "est": 0.073,
+        "ci": [
+          -0.023,
+          0.172
+        ]
+      },
+      "Zone B": {
+        "est": -0.126,
+        "ci": [
+          -0.211,
+          -0.034
+        ]
+      },
+      "Zone C": {
+        "est": -0.224,
+        "ci": [
+          -0.298,
+          -0.141
+        ]
+      },
+      "range": 0.297
+    },
+    "eff_1d": {
+      "Zone A": {
+        "est": 0.124,
+        "ci": [
+          0.024,
+          0.247
+        ]
+      },
+      "Zone B": {
+        "est": 0.45,
+        "ci": [
+          0.398,
+          0.5
+        ]
+      },
+      "Zone C": {
+        "est": 0.117,
+        "ci": [
+          -0.211,
+          0.251
+        ]
+      },
+      "range": 0.333
+    }
+  }
+}
